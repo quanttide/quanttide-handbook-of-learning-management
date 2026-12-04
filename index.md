@@ -10,11 +10,11 @@
 
 **组织活动 → 生产内容 → 规定方法 → 记录效果 → 判定学会 → 复用成果**
 
-- **组织活动**（[stages/activity.md](stages/activity.md)）：办学习活动，产出做事的原始材料与反馈。
-- **生产内容**（[stages/content.md](stages/content.md)）：把产出整理成可流通的内容，评审后带版本进入流通。
-- **规定方法**（[stages/method.md](stages/method.md)）：把做法固定成可执行、可复核的方法。
+- **组织活动**（[stages/organize.md](stages/organize.md)）：办学习活动，产出做事的原始材料与反馈。
+- **生产内容**（[stages/produce.md](stages/produce.md)）：把产出整理成可流通的内容，评审后带版本进入流通。
+- **规定方法**（[stages/define.md](stages/define.md)）：把做法固定成可执行、可复核的方法。
 - **记录效果**（[stages/record.md](stages/record.md)）：把做事产生的学习效果入档，留下证据。
-- **判定学会**（[stages/judgment.md](stages/judgment.md)）：按事先写好的标准认定是否学会。
+- **判定学会**（[stages/judge.md](stages/judge.md)）：按事先写好的标准认定是否学会。
 - **复用成果**（[stages/reuse.md](stages/reuse.md)）：把记下的东西给下一次学习用。
 
 复用的成果成为下一轮活动的素材，生命周期回到第一阶段。
